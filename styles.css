@@ -1,0 +1,131 @@
+.flex-container {
+  display: flex;
+  align-items: stretch;
+  background-color: #000000;
+  width: auto
+}
+
+.flex-container > div {
+  background-color: DodgerBlue;
+  color: white;
+  margin: 10px;
+  text-align: center;
+  line-height: 55px;
+  font-size: 28px;
+  width: auto
+}
+
+p {
+  font-size: 24px
+}
+
+a.two:link {color:red;}
+a.two:visited {color:blue;}
+a.two:hover {font-size:150%;}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Times New Roman', Times, serif;
+  margin: 0;
+}
+
+.header {
+  padding: 20px;
+  text-align: center;
+  background: #d6d6d6;
+  color: rgb(0, 0, 0);
+  font-size: 24px;
+}
+
+.navbar {
+  display: flex;
+  background-color: rgb(0, 91, 196);
+}
+
+.navbar a {
+  color: white;
+  padding: 14px 20px;
+  text-decoration: none;
+  text-align: center;
+  border-right: 1px solid white
+}
+
+.navbar a:hover {
+  background-color: #3ec202;
+  color: rgb(0, 0, 0);
+}
+
+.active {
+  background-color: #022674;
+}
+
+.row {  
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.side {
+  flex: 5%;
+  background-color: #d6d6d6;
+  padding: 20px;
+}
+
+.main {
+  flex: 70%;
+  background-color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+.footer {
+  padding: 20px;
+  text-align: center;
+  background-color: rgb(112, 184, 255);
+}
+
+@media screen and (max-width: 700px) {
+  .row, .navbar {   
+    flex-direction: column;
+  }
+}
+
+.red {
+  color: #ff0000;
+}
+
+.blue {
+  color: #0066ff;
+}
+
+.pic1 {
+  width: 35%;
+}
+
+.pic2 {
+  width: 25%;
+}
+
+.pic3 {
+  width: 35%;
+}
+
+.progress-container {
+  width: 100%;
+  background-color: #b3b3b3; 
+  height: 25px;
+}
+
+.progress-bar {
+  background-color: #4CAF50; 
+  height: 100%;
+  text-align: center; 
+  color: white; 
+  line-height: 25px; 
+}
+
+.small {
+  font-size: 18px;
+}
